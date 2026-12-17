@@ -132,23 +132,10 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 ### Graphs
 
 
-* S11 vs frequency
-<img width="1621" height="662" alt="Screenshot 2026-09-13 093430" src="https://github.com/user-attachments/assets/10cc6b4a-4d63-401c-951d-c523a60ccb08" />
+<img width="756" height="1280" alt="image" src="https://github.com/user-attachments/assets/4d4878ad-e172-4b3d-977e-7b89344ad0ad" />
+<img width="867" height="1280" alt="image" src="https://github.com/user-attachments/assets/2423520c-0213-4b25-be81-ebfccc29b048" />
 
 
-
-* VSWR vs frequency
-
-<img width="1623" height="662" alt="Screenshot 2026-09-13 093449" src="https://github.com/user-attachments/assets/c00fb669-22dc-4086-a927-5657036221a3" />
-
-
-* 2-D E-plane and H-plane radiation patterns
-
-
-<img width="1620" height="657" alt="Screenshot 2026-09-13 093522" src="https://github.com/user-attachments/assets/b2472055-6622-461c-bb57-bac1804cc2d7" />
-
-
----
 
 ## Precautions
 
